@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ride Partner</title>
+<style>
+body{font-family:Arial;background:#f1f4f8;margin:0;color:#222}
+header{background:#142b49;color:white;padding:22px}
+.card{background:white;margin:15px;padding:20px;border-radius:14px}
+button{background:#1769df;color:white;border:0;padding:14px;border-radius:8px;margin:4px}
+</style>
+</head>
+<body>
+<header>
+<h2>Ride Partner</h2>
+<p>Driver Dashboard</p>
+</header>
+<div class="card">
+<h3>Driver Status</h3>
+<p id="status">Offline</p>
+<button onclick="toggle()">Go Online</button>
+</div>
+<div class="card">
+<h3>Select Vehicle</h3>
+<button onclick="vehicle('Bike')">Bike</button>
+<button onclick="vehicle('Auto')">Auto</button>
+<button onclick="vehicle('Cab')">Cab</button>
+<p id="vehicle">Selected: Bike</p>
+</div>
+<div class="card">
+<h3>Today's Earnings</h3>
+<h1>₹0</h1>
+<p>Completed Rides: 0</p>
+</div>
+<div class="card">
+<h3>Ride Requests</h3>
+<p>No new requests.</p>
+<p>Demo version</p>
+</div>
+<script>
+let online=false;
+function toggle(){
+online=!online;
+document.getElementById('status').innerText=online?'Online (Demo)':'Offline';
+}
+function vehicle(v){
+document.getElementById('vehicle').innerText='Selected: '+v;
+}
+</script>
+</body>
+</html>
